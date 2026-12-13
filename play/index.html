@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Try 45 ForesightBench tasks in the browser. Observe, probe and predict physical outcomes, then compare your solution with a robot demonstration.">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<title>ForesightBench · Interactive Tasks</title>
+  <script type="module" crossorigin src="./assets/index-B21-oO9u.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/engine-DAxG4FhL.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-VFoKjaCT.css">
+  <link rel="stylesheet" href="./exhibit.css">
+  <script type="module" src="./exhibit.js"></script>
+</head>
+<body>
+  <header class="mast">
+    <h1><a href="../"><img width="178" src="../media/logo.png" alt="ForesightBench"></a></h1>
+    <nav class="lab-nav" aria-label="Exhibit navigation">
+      <a href="../#tasks">All tasks</a>
+      <a id="all-workspaces" href="./" hidden>All workspaces</a>
+    </nav>
+    <button type="button" id="guide" class="quiet">How to play</button>
+  </header>
+  <main id="workspace" aria-label="Three independent ForesightBench workspaces"></main>
+  <dialog id="sheet" aria-labelledby="dialog-title">
+    <div class="sheet-head"><h2 id="dialog-title"></h2><button type="button" class="round" id="close" aria-label="Close"></button></div>
+    <div id="sheet-content"></div>
+  </dialog>
+  <noscript>Enable JavaScript to run ForesightBench.</noscript>
+</body>
+</html>

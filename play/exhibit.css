@@ -1,0 +1,79 @@
+p, li {
+  text-align: justify;
+  text-justify: inter-word;
+  text-align-last: start;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  hyphenate-limit-chars: 7 3 3;
+}
+.lab-nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border-left: 1px solid var(--line);
+  padding-left: 1rem;
+}
+.lab-nav a {
+  color: var(--blue);
+  text-underline-offset: .23em;
+  font-size: .94rem;
+}
+#workspace.focus-workspace {
+  display: block;
+  width: min(100%, 58rem);
+  margin-inline: auto;
+}
+.focus-workspace .pane:not(.expanded) .frame {
+  aspect-ratio: 1.6;
+  min-height: 200px;
+  max-height: 64dvh;
+}
+@media (max-width: 620px) {
+  .mast { flex-wrap: wrap; padding-block: .7rem; }
+  .mast h1 { flex-basis: 100%; }
+  .lab-nav { border: 0; padding-left: 0; }
+  .lab-nav a { display: inline-flex; min-height: 44px; align-items: center; }
+  .focus-workspace .pane:not(.expanded) .frame { aspect-ratio: 1.1; }
+}
+
+.embed, .embed body, .embed #workspace.focus-workspace, .embed .pane,
+.embed .focus-workspace .pane:not(.expanded) .frame {
+  height: 100%;
+  width: 100%;
+  max-width: none;
+  max-height: none;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  overflow: hidden;
+}
+.embed .mast, .embed .pane-header, .embed .task-choice, .embed .difficulty,
+.embed .expand, .embed .help { display: none; }
+.embed .controls {
+  position: absolute;
+  z-index: 3;
+  right: 12px;
+  bottom: 12px;
+  width: auto;
+  margin: 0;
+}
+.embed .actions { width: auto; gap: 5px; }
+.embed .actions button {
+  padding: 0 12px;
+  width: auto;
+  min-width: 0;
+  min-height: 36px;
+  color: #fff;
+  background: #172637;
+  font-size: .875rem;
+  border: 1px solid #fff8;
+}
+.embed .actions button:focus-visible { outline: 3px solid white; }
+.embed .actions button:hover { background: #2c4864; }
+.embed .frame video { display: block; width: 100%; height: 100%; background: #18212b; }
+.embed .frame canvas { cursor: default; touch-action: pan-y; }
+@media (pointer: coarse) {
+  .embed .actions button { min-height: 44px; }
+}

@@ -1,0 +1,227 @@
+{
+  "OD1_easy": {
+    "file": "OD1_easy.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/OD1_easy_expert_2k.mp4",
+    "sha256": "c1f90639c25868de053f61b39432b834e60693b971685be89fcdebccc32bc8d8"
+  },
+  "OD1_medium": {
+    "file": "OD1_medium.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/OD1_medium_expert_2k.mp4",
+    "sha256": "043ed2a736a8363555a6f2814a3320a68812f4e1b84a81e8944c2fe110ae2e97"
+  },
+  "OD1_hard": {
+    "file": "OD1_hard.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/OD1_hard_expert_2k.mp4",
+    "sha256": "b90e884ce3e261c33c20984282ea613d19d949803c64daf9c0427e50ac67db71"
+  },
+  "OD2_easy": {
+    "file": "OD2_easy.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/OD2_easy_expert_2k.mp4",
+    "sha256": "a6faeb4a59a6e4ccc5a0f130595bbdb9ddbc5615716531f68651709fbc615f3a"
+  },
+  "OD2_medium": {
+    "file": "OD2_medium.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/OD2_medium_expert_2k.mp4",
+    "sha256": "28a04285b3cc05a011f891de7c4645403c39a5a78d729d5a522d7adf05425da3"
+  },
+  "OD2_hard": {
+    "file": "OD2_hard.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/OD2_hard_expert_2k.mp4",
+    "sha256": "b486721ae7ddb5bd8a912f7257842a09588f20e1fe890b072906bf9f74eaa0f2"
+  },
+  "OD3_easy": {
+    "file": "OD3_easy.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/OD3_easy_expert_2k.mp4",
+    "sha256": "08df15bcf530817934d91da8e97986cd05d449d45143367c6905f8d7ebfce3fd"
+  },
+  "OD3_medium": {
+    "file": "OD3_medium.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/OD3_medium_expert_2k.mp4",
+    "sha256": "9c02af9d880464f030ed109f997ad04600387dec2a333e5e8055755b5b891373"
+  },
+  "OD3_hard": {
+    "file": "OD3_hard.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/OD3_hard_expert_2k.mp4",
+    "sha256": "c0113aa7679ee98678c62fff289fa6fa947b69df57ece56c9d21fc1c51500755"
+  },
+  "OD4_easy": {
+    "file": "OD4_easy.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/OD4_easy_expert_2k.mp4",
+    "sha256": "13980303df1e8b60f9c9bb8f8321e55d5ef108e1fb13b31171ae19572e864890"
+  },
+  "OD4_medium": {
+    "file": "OD4_medium.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/OD4_medium_expert_2k.mp4",
+    "sha256": "a756bb4056791fead9b3a7303367e34407c790ee1076d41b261f9a65e09ea2db"
+  },
+  "OD4_hard": {
+    "file": "OD4_hard.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/OD4_hard_expert_2k.mp4",
+    "sha256": "e3130f8ecd7108ea20b3c28b699c604ab1839c203e0c3250a58ba8da25cc1100"
+  },
+  "OD5_easy": {
+    "file": "OD5_easy.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/OD5_easy_expert_2k.mp4",
+    "sha256": "3878ded8657e2d73cfdf23653620bb47fde8a5dabea0f8899213bf155b2df39f"
+  },
+  "OD5_medium": {
+    "file": "OD5_medium.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/OD5_medium_expert_2k.mp4",
+    "sha256": "f18aa8bfe50de71b96ed3f3a3bc5bfdf3d07ce2bc448ad67612751ff2c112524"
+  },
+  "OD5_hard": {
+    "file": "OD5_hard.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/OD5_hard_expert_2k.mp4",
+    "sha256": "2bef785f0101afcd387b55236e832be33db09802d2649a43abed9a3a580e974b"
+  },
+  "PD1_easy": {
+    "file": "PD1_easy.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/PD1_easy_expert_2k.mp4",
+    "sha256": "6dd910e0f51dca18b82249580d7727d4af0445e29241579304855f3791c2272d"
+  },
+  "PD1_medium": {
+    "file": "PD1_medium.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/PD1_medium_expert_2k.mp4",
+    "sha256": "73c88e4e8fbb498c8237b9063b571b3be66c0a94d048cd2257dca613e6ccd2c4"
+  },
+  "PD1_hard": {
+    "file": "PD1_hard.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/PD1_hard_expert_2k.mp4",
+    "sha256": "d6e768db58b76af54ee4647cfefcdcbb17cfbd580c658592d075085846961986"
+  },
+  "PD2_easy": {
+    "file": "PD2_easy.mp4?v=9b8a0ad5",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/9b8a0ad52f9931c1a2fe50a64b6581054a9369f7/high2K/PD2_easy_expert_2k.mp4",
+    "sha256": "d47d030a50b7e0b2428abd66ec3f9a3815ef5c417cce18a7868cda7a5b43da94"
+  },
+  "PD2_medium": {
+    "file": "PD2_medium.mp4?v=9b8a0ad5",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/9b8a0ad52f9931c1a2fe50a64b6581054a9369f7/high2K/PD2_medium_expert_2k.mp4",
+    "sha256": "2429c601a604ca95f470c8b18f21c4b76a1b02ffef0a48cf47e3f1f1bb4c70a4"
+  },
+  "PD2_hard": {
+    "file": "PD2_hard.mp4?v=9b8a0ad5",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/9b8a0ad52f9931c1a2fe50a64b6581054a9369f7/high2K/PD2_hard_expert_2k.mp4",
+    "sha256": "e8d1c763a90d4d8265097b0474526daf6e43d8b5b57930dc740ba50862c8e56c"
+  },
+  "PD3_easy": {
+    "file": "PD3_easy.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/PD3_easy_expert_2k.mp4",
+    "sha256": "304e5e76d733bb26ddf5e0f8f27133560fc5dc5d55b8dc6030c2cf8af6555264"
+  },
+  "PD3_medium": {
+    "file": "PD3_medium.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/PD3_medium_expert_2k.mp4",
+    "sha256": "095cd01f8f432e6ecac8290ec7a9118a899ae97401aef931645b156c2aba1d6b"
+  },
+  "PD3_hard": {
+    "file": "PD3_hard.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/PD3_hard_expert_2k.mp4",
+    "sha256": "c4569daad4287ca7cec4dc8139082742c4809ea7206c214ec4896aedfe280791"
+  },
+  "PD4_easy": {
+    "file": "PD4_easy.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/PD4_easy_expert_2k.mp4",
+    "sha256": "eb9e1d4c06738952253b982f1a596f627986428f7b62fce0d09b215b181e2913"
+  },
+  "PD4_medium": {
+    "file": "PD4_medium.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/PD4_medium_expert_2k.mp4",
+    "sha256": "6dd38322e46d00e29b86d8baed69e3bd1299c43e0d3a9ad74382518581ccd77b"
+  },
+  "PD4_hard": {
+    "file": "PD4_hard.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/PD4_hard_expert_2k.mp4",
+    "sha256": "7a74444b72a5ef70498f5a8c46ee15162e4e61573004b0f5d0f2cce9603a7d1f"
+  },
+  "PD5_easy": {
+    "file": "PD5_easy.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/PD5_easy_expert_2k.mp4",
+    "sha256": "ac9e04b24e9f3c81b4f2846976b9689c59237231197da74205788a1d7ea582f6"
+  },
+  "PD5_medium": {
+    "file": "PD5_medium.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/PD5_medium_expert_2k.mp4",
+    "sha256": "95e5102ff70478227294821e1f5323c70bdf47e3c7da5f756f9d0832b32038f2"
+  },
+  "PD5_hard": {
+    "file": "PD5_hard.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/PD5_hard_expert_2k.mp4",
+    "sha256": "1e773f262234f164b51447321462cf82764b351bde8f7f18ac98e0083e56ebf4"
+  },
+  "SD1_easy": {
+    "file": "SD1_easy.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/SD1_easy_expert_2k.mp4",
+    "sha256": "bdb14432ab7d8944b851388d2c9f98f90765b78a933509b77cb3b9fe64803709"
+  },
+  "SD2_easy": {
+    "file": "SD2_easy.mp4?v=9b8a0ad5",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/9b8a0ad52f9931c1a2fe50a64b6581054a9369f7/high2K/SD2_easy_expert_2k.mp4",
+    "sha256": "a63d4fdde2bf63da26ccbbdcb52291a1819f4508d0d9ef609ecb69f7b2275840"
+  },
+  "SD2_medium": {
+    "file": "SD2_medium.mp4?v=9b8a0ad5",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/9b8a0ad52f9931c1a2fe50a64b6581054a9369f7/high2K/SD2_medium_expert_2k.mp4",
+    "sha256": "13a26e153aa80af86646a7772ec60b5ee629463d30dd62ff3e799ea6aa3efc3c"
+  },
+  "SD2_hard": {
+    "file": "SD2_hard.mp4?v=9b8a0ad5",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/9b8a0ad52f9931c1a2fe50a64b6581054a9369f7/high2K/SD2_hard_expert_2k.mp4",
+    "sha256": "be5089db9f14c0de8f9957cb0fcfca92c4a702755d94f3295ddab4d7aa401b4f"
+  },
+  "SD3_easy": {
+    "file": "SD3_easy.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/SD3_easy_expert_2k.mp4",
+    "sha256": "4160ea01db804306838e6aa42a5d59aa39cb5229536ceb5544aff7b2dd9b2e15"
+  },
+  "SD3_medium": {
+    "file": "SD3_medium.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/SD3_medium_expert_2k.mp4",
+    "sha256": "f6d641f82b908b830e4f1038bd51749ab817b0a881b0ce11c6bf5e7f88ce5ce2"
+  },
+  "SD3_hard": {
+    "file": "SD3_hard.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/SD3_hard_expert_2k.mp4",
+    "sha256": "d8b14dd6d100ea47f954bd492e6551d9be173936f79c46bfa302ede419485b96"
+  },
+  "SD4_easy": {
+    "file": "SD4_easy.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/SD4_easy_expert_2k.mp4",
+    "sha256": "594379e0bd82ad084d17046575de45c1abf777683eb9cc778e1c959bdb50bfbb"
+  },
+  "SD4_medium": {
+    "file": "SD4_medium.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/SD4_medium_expert_2k.mp4",
+    "sha256": "9afb65cb0e810e97d6c7acbcb6c2c5ff9029ceaa07d5c00b493ec518f51e2b9c"
+  },
+  "SD4_hard": {
+    "file": "SD4_hard.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/SD4_hard_expert_2k.mp4",
+    "sha256": "54707a42271a4a2ac965b3f14446a24049a86545cee683a46052a478666152ee"
+  },
+  "SD5_easy": {
+    "file": "SD5_easy.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/SD5_easy_expert_2k.mp4",
+    "sha256": "e6d548e6ee134ad701f95820ffa830ccc00b1c32031b6e3e98a425bbf723f181"
+  },
+  "SD5_medium": {
+    "file": "SD5_medium.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/SD5_medium_expert_2k.mp4",
+    "sha256": "c91d7aa7468d38184a35b7ce6a1834d2dbb7d71453ae554b8f50006a2c5d181c"
+  },
+  "SD5_hard": {
+    "file": "SD5_hard.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/SD5_hard_expert_2k.mp4",
+    "sha256": "cd32caf82757d241bf09d2b5eecac05908624ec79c28a985bdd0a49682455e31"
+  },
+  "SD1_medium": {
+    "file": "SD1_medium.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/SD1_medium_expert_2k.mp4",
+    "sha256": "075dec81716fe82fa9a55764088426686c68619b8a2391728e834df2efb450dd"
+  },
+  "SD1_hard": {
+    "file": "SD1_hard.mp4",
+    "source": "https://github.com/yuhongwei22/ForesightBench/blob/pzj/high2K/SD1_hard_expert_2k.mp4",
+    "sha256": "ece9472019cc8cfd6ef85f904203045859fd7907363da953512411a2af6299b8"
+  }
+}
