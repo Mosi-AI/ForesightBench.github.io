@@ -1,4 +1,4 @@
-import { MovingTray } from './moving-tray.js';
+import { MovingTray } from './moving-tray.js?v=5541b7848f';
 
 const pick = id => document.getElementById(id);
 const arena = pick('drop');
