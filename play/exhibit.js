@@ -1,4 +1,4 @@
-import './assets/index-B21-oO9u.js';
+import './assets/index-BFjaOqVp.js';
 
 const query = new URLSearchParams(location.search);
 const task = /^(OD|PD|SD)([1-5])$/i.exec(query.get('task') || '');
