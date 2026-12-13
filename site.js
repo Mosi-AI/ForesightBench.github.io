@@ -1,5 +1,7 @@
 import { suites } from './tasks.js';
 
+const asset = window.fbAsset || (path => path);
+
 const find = selector => document.querySelector(selector);
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const film = find('#intro');
@@ -66,7 +68,7 @@ new IntersectionObserver(([entry]) => {
 
 // Refresh only the updated recordings and stills, keeping other tasks cached.
 const mediaVersion = id => id === 'PD2' || id === 'SD2' ? '9b8a0ad5' : '2k';
-const mediaPath = (id, difficulty) => 'play/reference-video/' + id + '_' + difficulty + '.mp4?v=' + mediaVersion(id);
+const mediaPath = (id, difficulty) => asset('play/reference-video/') + id + '_' + difficulty + '.mp4?v=' + mediaVersion(id);
 
 function chooseLevel(index) {
   levelButtons.forEach((button, i) => button.setAttribute('aria-pressed', String(index === i)));
@@ -74,7 +76,7 @@ function chooseLevel(index) {
   find('#clue').textContent = selected.clues[index];
   find('#try').href = 'play/?task=' + selected.id + '&level=' + level;
   demo.setAttribute('aria-label', selected.name + ' demonstration, ' + level);
-  demo.poster = 'play/assets/reference/' + selected.id + '_' + level + '-0.webp?v=' + mediaVersion(selected.id);
+  demo.poster = asset('play/assets/reference/') + selected.id + '_' + level + '-0.webp?v=' + mediaVersion(selected.id);
   demo.src = mediaPath(selected.id, level);
   demo.play().catch(() => {});
 }
@@ -168,7 +170,7 @@ function makeRow(suite, index) {
   const lane = section.querySelector('.lane');
   const rowTasks = suite.tasks.map((entry, i) => {
     const id = suite.id + (i + 1);
-    const task = { ...entry, suite, id, poster: 'media/stills/' + id.toLowerCase() + '.webp?v=' + mediaVersion(id) };
+    const task = { ...entry, suite, id, poster: asset('media/stills/') + id.toLowerCase() + '.webp?v=' + mediaVersion(id) };
     tasks.set(id, task);
     return task;
   });

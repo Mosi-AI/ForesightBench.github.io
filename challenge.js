@@ -26,7 +26,8 @@ let currentPose = 'grip-0';
 
 // Projection of the original OD4 Hard rail in cover/studio-view.js.
 const project = (x, y) => [298.438 + 820.291*x, 524.407 + 117.486*x - 802.017*y];
-const poseFile = pose => 'media/od4/' + pose + '.webp';
+const asset = window.fbAsset || (path => path);
+const poseFile = pose => asset('media/od4/') + pose + '.webp';
 const poses = new Map();
 function warmPoses() {
   if (poses.size) return;
