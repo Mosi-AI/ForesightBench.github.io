@@ -26,22 +26,7 @@ find('header a[href="#abstract"]').addEventListener('click', openAbstract);
 window.addEventListener('hashchange', followFragment);
 followFragment();
 
-// Give the cover and controls priority. Leave any early user playback alone.
-function preloadFilm() {
-  if (cover.hidden || !film.paused || film.readyState !== 0) return;
-  film.preload = 'auto';
-  film.load();
-}
-function queueFilm() {
-  if ('requestIdleCallback' in window) {
-    window.requestIdleCallback(preloadFilm, { timeout: 1200 });
-  } else {
-    window.setTimeout(preloadFilm, 0);
-  }
-}
-if (document.readyState === 'complete') queueFilm();
-else window.addEventListener('load', queueFilm, { once: true });
-
+// The poster loads first. Request the film on explicit playback.
 function playFilm() {
   cover.hidden = true;
   film.controls = true;
@@ -125,7 +110,7 @@ function playPreview(tile) {
   video.addEventListener('playing', () => video.classList.add('playing'), { once: true });
   const delay = setTimeout(() => {
     tile.querySelector('.thumb').append(video);
-    video.src = mediaPath(tile.dataset.task, 'medium');
+    video.src = 'media/preview/' + tile.dataset.task + '.mp4';
     video.play().catch(() => {});
   }, 160);
   preview = { tile, video, delay };
