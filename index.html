@@ -13,7 +13,7 @@
   <link rel="modulepreload" href="moving-tray.js">
   <script type="module" src="challenge.js"></script>
   <script type="module" src="carousel.js?v=8"></script>
-  <script type="module" src="site.js?v=9b8a0ad5"></script>
+  <script type="module" src="site.js?v=f7fbcb8"></script>
 </head>
 <body>
   <a class="skip" href="#tasks">Skip to tasks</a>
@@ -249,7 +249,10 @@
   </dialog>
   <dialog id="scene" aria-labelledby="scene-title">
     <div class="dialog-inner">
-      <div class="dialog-head"><span id="code"></span><button class="close" aria-label="Close task"></button></div>
+      <form class="dialog-head" method="dialog">
+        <span id="code"></span>
+        <button type="submit" class="close" aria-label="Close task"></button>
+      </form>
       <h2 id="scene-title"></h2>
       <p id="prompt"></p>
       <div id="levels" role="group" aria-label="Task difficulty">

@@ -92,7 +92,6 @@ function openTask(id, level = 1) {
   chooseLevel(level);
 }
 levelButtons.forEach((button, index) => button.addEventListener('click', () => chooseLevel(index)));
-find('.close').addEventListener('click', () => dialog.close());
 dialog.addEventListener('click', event => {
   if (event.target === dialog) dialog.close();
 });
