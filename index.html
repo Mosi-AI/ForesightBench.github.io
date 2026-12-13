@@ -9,7 +9,7 @@
   <link rel="icon" href="play/favicon.svg">
   <link rel="preload" href="media/google-sans-flex-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="media/od4/grip-0.webp" as="image" fetchpriority="high">
-  <link rel="stylesheet" href="site.css?v=8">
+  <link rel="stylesheet" href="site.css?v=9">
   <link rel="modulepreload" href="moving-tray.js">
   <script type="module" src="challenge.js?v=8bd2a6e"></script>
   <script type="module" src="carousel.js?v=8"></script>
@@ -26,7 +26,12 @@
         <a href="#figure-1">Categories</a>
         <a href="#tasks">Tasks</a>
       </nav>
-      <a href="play/" class="playground">Playground <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <a href="play/" class="playground" aria-label="Playground — try all 45 tasks">
+        <span class="play-note" aria-hidden="true">Try it yourself!
+          <svg viewBox="0 0 50 26"><path pathLength="1" d="M2 10C18 29 34 16 26 9C18 2 12 27 47 8M36 6L47 8L42 18"/></svg>
+        </span>
+        Playground <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+      </a>
       <button class="menu" type="button" aria-label="Toggle navigation" aria-controls="main-nav" aria-expanded="false"><span></span><span></span></button>
     </div>
   </header>
@@ -82,11 +87,16 @@
           </div>
           <div class="slide-copy">
             <h1>Can robots discover physical evidence and act on it?</h1>
-            <p id="hint" role="status" aria-live="polite" aria-atomic="true"><strong>Try it yourself.</strong> Drag the ball to the yellow marks and release it into the moving tray.</p>
+            <p id="hint" role="status" aria-live="polite" aria-atomic="true"><strong>Drag the ball</strong> to the yellow marks and release it into the moving tray.</p>
             <div class="actions">
               <button class="pill release" id="release" type="button" aria-keyshortcuts="Space"><span>Center ball</span><kbd aria-hidden="true">Space</kbd></button>
               <a class="pill outline" id="watch" href="#film"><i class="triangle"></i>Watch video</a>
             </div>
+            <a class="play-all" href="play/">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h8q4-1 5 5l1 6c.35 3.5-2.2 4-4 2l-2.5-3h-7L6 19c-1.8 2-4.35 1.5-4-2l1-6q1-6 5-5Z"/><path d="M6 11h4m-2-2v4m7-1h.15M18 10h.15"/></svg>
+              <span class="play-lead">Try it yourself</span><span>Play all 45 tasks</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+            </a>
           </div>
         </article>
         <article class="slide pd following" aria-label="PD4 Ball weighing, hard" aria-hidden="true">
