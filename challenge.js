@@ -28,13 +28,12 @@ let currentPose = 'grip-0';
 const project = (x, y) => [298.438 + 820.291*x, 524.407 + 117.486*x - 802.017*y];
 const poseFile = pose => 'media/od4/' + pose + '.webp';
 const poses = new Map();
-function warmPoses(full = false) {
-  if (poses.size && (!full || poses.size > 3)) return;
+function warmPoses() {
+  if (poses.size) return;
   const order = ['grip-0', 'grip-30','open-6'];
   for (let stride of [5,1]) for (let i=stride; i<30; i+=stride) order.push('grip-'+i);
   for (let i=1; i<6; i++) order.push('open-'+i);
-  for (const name of new Set(full ? order : order.slice(0,3))) {
-    if (poses.has(name)) continue;
+  for (const name of new Set(order)) {
     const img = new Image();
     poses.set(name,img);
     img.decoding='async';
@@ -127,11 +126,7 @@ function sync() {
   warmPoses();
   if (!paused && !game.result) tickId=requestAnimationFrame(tick);
 }
-for (const el of [handle,button]) {
-  for (const key of ['focus','pointerenter','pointerdown']) el.addEventListener(key, () => warmPoses(true), {once:true});
-}
 function act() {
-  warmPoses(true);
   if (drag || centering) return;
   if (game.result) {
     game.reset();
